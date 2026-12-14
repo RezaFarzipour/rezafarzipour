@@ -1,5 +1,5 @@
-# 💫 About Me:
-Frontend today, Full-Stack tomorrow! 🚀
+# Reza Farzipour:
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&width=435&lines=Frontend+Engineer+%7C+React+%7C+Next.js+%7C+TypeScript;Building+Scalable%2C+High-Performance+Web+Applications;Passionate+About+Software+Architecture+%26+Clean+Code)](https://git.io/typing-svg)
 
 
 ## 🌐 Socials:
